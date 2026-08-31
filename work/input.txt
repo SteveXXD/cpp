@@ -1,21 +1,5 @@
-5
+0 1
 
-green
+4 2
 
-red
-
-blue
-
-red
-
-red
-
-3
-
-pink
-
-orange
-
-pink
-
-0
+0 0
